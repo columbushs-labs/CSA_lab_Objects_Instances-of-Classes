@@ -13,7 +13,8 @@ public class Lab1_12 {
     public static String q1() {
         // create a Point at (5,10) and return its coordinates as a string
         Point p = new Point(5, 10);
-        return "(" + p.x + ", " + p.y + ")";
+        String result =  "" + p.getX() + ", " + p.getY();
+        return result;
     }
 
     // 2. Move a Point (0,0) to (4,7) and return coordinates
@@ -21,7 +22,8 @@ public class Lab1_12 {
         // start at (0,0), move to (4,7) and return coordinates
         Point p = new Point(0, 0);
         p.setLocation(4, 7);
-        return "(" + p.x + ", " + p.y + ")";
+        String result =  "" + p.getX() + ", " + p.getY();
+        return result;
     }
 
     // 3. Find distance between (0,0) and (3,4)
