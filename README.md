@@ -16,7 +16,8 @@
 
 1. **Creating a Point**  
    - Create a `Point` object at coordinates `(5, 10)`.  
-   - Use `.getX()` and `.getY()` to return the x- and y-values.  
+   - Use `.getX()` and `.getY()` to return the x- and y-values.
+     
 
 2. **Moving a Point**  
    - Create a `Point` at `(0, 0)`.  
