@@ -1,4 +1,6 @@
 
+import java.awt.Point;
+
 public class Lab1_12 {
     public static void main(String[] args) {
         System.out.println("Task 1: " + q1());
@@ -9,25 +11,34 @@ public class Lab1_12 {
 
     // 1. Create Point (5,10) and return coordinates
     public static String q1() {
-        // TODO
-        return "";
+        // create a Point at (5,10) and return its coordinates as a string
+        Point p = new Point(5, 10);
+        return "(" + p.x + ", " + p.y + ")";
     }
 
     // 2. Move a Point (0,0) to (4,7) and return coordinates
     public static String q2() {
-        // TODO
-        return "";
+        // start at (0,0), move to (4,7) and return coordinates
+        Point p = new Point(0, 0);
+        p.setLocation(4, 7);
+        return "(" + p.x + ", " + p.y + ")";
     }
 
     // 3. Find distance between (0,0) and (3,4)
     public static double q3() {
-        // TODO
-        return 0.0;
+        // distance between (0,0) and (3,4)
+        Point a = new Point(0, 0);
+        Point b = new Point(3, 4);
+        return a.distance(b);
     }
 
     // 4. Show that two Points with same values are different objects
     public static String q4() {
-        // TODO
-        return "";
+        // two Points with same coordinates are equal by value but are different objects
+        Point p1 = new Point(2, 3);
+        Point p2 = new Point(2, 3);
+        boolean sameReference = (p1 == p2);
+        boolean equalValues = p1.equals(p2);
+        return "p1 == p2: " + sameReference + "; p1.equals(p2): " + equalValues;
     }
 }
