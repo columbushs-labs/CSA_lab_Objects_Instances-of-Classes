@@ -1,3 +1,4 @@
+import java.awt.Point;
 
 public class Lab1_12 {
     public static void main(String[] args) {
@@ -10,13 +11,18 @@ public class Lab1_12 {
     // 1. Create Point (5,10) and return coordinates
     public static String q1() {
         // TODO
-        return "";
+        Point p1 = new Point(5, 10);
+        String result = p1.getX() + ", " + p1.getY();
+        return result;
     }
 
     // 2. Move a Point (0,0) to (4,7) and return coordinates
     public static String q2() {
         // TODO
-        return "";
+        Point p1 = new Point();
+        p1.move(4, 7);
+        String result = p1.getX() + ", " + p1.getY();
+        return result;
     }
 
     // 3. Find distance between (0,0) and (3,4)
